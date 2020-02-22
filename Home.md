@@ -26,4 +26,12 @@ Test Motion
 Test Imu in RViz
 ----------------
 
-- ``roslaunch bitbots_ros_control rviz_interactive_imu.launch``
+- ``roslaunch bitbots_ros_control rviz_interactive_imu.launch``  
+
+Run all the packages  
+--------------------
+
+- ``roslaunch bitbots_bringup simulator.launch``  
+- ``roslaunch bitbots_bringup highlevel.launch vision:=true use_fake_walk:=true``  
+- ``roslaunch bitbots_bringup load_robot_description.launch``   
+besides，you should run [gamecontroller](https://github.com/RoboCup-Humanoid-TC/GameController) in another terminal.  
