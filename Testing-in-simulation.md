@@ -5,6 +5,7 @@ This Doc describe how to test the robot in simulation environment.
 
 Set Environment
 -------------
+- ``mv set_gazebo_environment catkin_catkinname/src``
 - ``bash set_gazebo_environment`` to set test environment
 
 
