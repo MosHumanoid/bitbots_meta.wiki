@@ -3,6 +3,12 @@ Testing
 This Doc describe how to test the robot in simulation environment.  
 
 
+Set Environment
+-------------
+- ``bash set_gazebo_environment`` to set test environment
+
+
+
 Test Behavior
 -------------
 - Test the behavior in the visualization
