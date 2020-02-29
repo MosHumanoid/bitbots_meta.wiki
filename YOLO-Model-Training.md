@@ -28,6 +28,21 @@ your dataset should include the following parts:
 
 ***
 ### few tips:
-cfg and names file can be found on <https://github.com/MosHumanoid/YOLO-Model-Training>
+cfg and names file and also other file examples can be found on <https://github.com/MosHumanoid/YOLO-Model-Training>
 
+# Training:
+## environment:
+'git clone https://github.com/ultralytics/yolov3.git'
 
+prepare your relies
+
+## train:
+'''
+python3 train.py \
+  --data data/xx.data \
+  --cfg cfg/xx.cfg \
+  --weights weights/yolov3-tiny.pt \
+  --epochs 100
+'''
+
+yolov3-tiny.pt is a pre-trained model if you don't want it, you can try '--weights \" \"'
