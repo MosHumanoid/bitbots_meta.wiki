@@ -1,14 +1,21 @@
-使用reconfigure对vision和white_balancer的参数进行调节。
-在运行vision_startup.launch时,设置debug参数为true:
+Use reconfigure to change the vision and white_balancer parameters.
+When running vision_startup.launch, set the debug parameter to true:
 ```sh
 roslaunch bitbots_vision vision_startup.launch sim:=true debug:=true
 ```
-目前没有比较好的参数供参考。使用的.pickle或.yaml文件来源，参考[colorPicker](https://github.com/Zcyyy/ColorPicker)。  
-rqt_reconfigure的使用方法参考[ros.org](http://wiki.ros.org/rqt_reconfigure),调用reconfigure的方法:
+There are no good parameters at present. Use .pickle or .yaml file source, reference[colorPicker](https://github.com/Zcyyy/ColorPicker)。  
+How to use rqt_reconfigure refer to [ros.org](http://wiki.ros.org/rqt_reconfigure), call the reconfigure method:
 ```sh
 rosrun rqt_reconfigure rqt_reconfigure  
 ```
-除此之外，还需要运行white_balancer包，在bitbots_bringup中，直接运行basler_camera.launch即可。参考[nodelet](http://wiki.ros.org/nodelet)。需要对相应的topic进行更改，具体参数参考vision。
+In addition, you need to run the white_balancer package, and in bitbots_bringup, just run the basler_camera.launch. Reference [nodelet](http://wiki.ros.org/nodelet). The corresponding topic needs to be changed. Please refer to vision for specific parameters.
 
+ ## debugging
+```sh
+roslaunch bitbots_vision vision_startup.launch sim:=true debug:=true
+roslaunch bitbots_bringup simulator.launch use_fake_walk:=true
+roslaunch bitbots_bringup basler_camera.launch
+```
+use rqt_reconfigure and image_view as monitor.
  ## TODO:
  - [ ] usb_cam中的ffmeg有bug，目前未解决。bug位置在src/usb_cam.cpp line 449。可能由于ffmeg版本变动或图像格式转换的问题。
