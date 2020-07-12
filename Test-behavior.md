@@ -2,14 +2,14 @@
 
 Package needed:
 
-> bio_ik_msgs
-> bitbots_blackboard
-> bitbots_body_behavior
-> bitbots_head_behavior
-> bitbots_msgs
-> bitbots_bringup
-> dynamic_stack_decider
-> dynamic_stack_decider_visualization
+> bio_ik_msgs\
+> bitbots_blackboard\
+> bitbots_body_behavior\
+> bitbots_head_behavior\
+> bitbots_msgs\
+> bitbots_bringup\
+> dynamic_stack_decider\
+> dynamic_stack_decider_visualization\
 > humanoid_league_msgs
 
 Open gazebo simulator by 
