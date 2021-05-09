@@ -16,6 +16,3 @@ roslaunch bitbots_vision vision_startup.launch sim:=true debug:=true
 roslaunch bitbots_bringup simulator.launch use_fake_walk:=true
 roslaunch bitbots_bringup basler_camera.launch
 ```
-use rqt_reconfigure and image_view as monitor.
- ## TODO:
- - [ ] usb_cam中的ffmeg有bug，目前未解决。bug位置在src/usb_cam.cpp line 449。可能由于ffmeg版本变动或图像格式转换的问题。
